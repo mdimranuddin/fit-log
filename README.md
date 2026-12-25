@@ -65,3 +65,9 @@ fitlog/
     ├── banner.png
     └── logo.png
 ```
+
+## 👨‍💻 Author
+
+**Mohammad Imran Uddin**                           
+
+🐙 [GitHub](https://github.com/mdimranuddin) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammadimranuddin) · 🌐 [Portfolio](https://mdimranuddin.vercel.app)
