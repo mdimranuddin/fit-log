@@ -1,4 +1,4 @@
-# 💪 FitLog — Workout Library (Next.js)
+# 💪 FitLog — Workout Library
 
 > Train with intent. Log every set.
 
