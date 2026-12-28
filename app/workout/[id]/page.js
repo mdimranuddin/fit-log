@@ -65,10 +65,10 @@ export default function WorkoutDetail() {
       <div style={{maxWidth:"1100px", margin:"0 auto", display:"grid",
         gridTemplateColumns:"repeat(auto-fit, minmax(300px, 1fr))", gap:"40px"}}>
 
-        <div style={{position:"relative", minHeight:"450px", borderRadius:"16px", overflow:"hidden"}}>
+        <div style={{position:"relative", aspectRatio:"1 / 1", alignSelf:"start", position:"sticky", top:"90px", position:"sticky", top:"90px", borderRadius:"16px", overflow:"hidden"}}>
           <Image src={workout.image} alt={workout.name} fill
             sizes="(max-width:768px) 100vw, 50vw"
-            style={{objectFit:"contain", backgroundColor:"#1a1a1a"}} priority />
+            style={{objectFit:"cover", objectPosition:"center 20%"}} priority />
         </div>
 
         <div>

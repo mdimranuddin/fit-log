@@ -120,10 +120,10 @@ function WorkoutCard({ workout }) {
         onMouseEnter={e=>{e.currentTarget.style.borderColor="#ccff00";e.currentTarget.style.transform="translateY(-2px)"}}
         onMouseLeave={e=>{e.currentTarget.style.borderColor="#222";e.currentTarget.style.transform="translateY(0)"}}>
 
-        <div style={{position:"relative", height:"190px", width:"100%", flexShrink:0}}>
+        <div style={{position:"relative", aspectRatio:"4 / 3", width:"100%", flexShrink:0}}>
           <Image src={workout.image} alt={workout.name} fill
             sizes="(max-width:640px) 100vw,(max-width:1024px) 50vw,33vw"
-            style={{objectFit:"cover"}} />
+            style={{objectFit:"cover", objectPosition:"center 20%"}} />
         </div>
 
         <div style={{padding:"16px", flex:1, display:"flex", flexDirection:"column"}}>
