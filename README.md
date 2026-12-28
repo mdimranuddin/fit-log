@@ -14,7 +14,7 @@
 | 🚀 Live Site | https://b14-a6-fit-log-umber.vercel.app |
 | 🖥️ Repository | https://github.com/mdimranuddin/fit-log |
 | 🔌 API (all workouts) | https://api.api-store.workers.dev/api/fitlog |
-| 🔌 API (single workout) | https://api.api-store.workers.dev/api/fitlog/:id |
+| 🔌 API (single workout) | https://api.api-store.workers.dev/api/fitlog/:id (example: https://api.api-store.workers.dev/api/fitlog/1) |
 
 ## 🎯 Purpose
 
