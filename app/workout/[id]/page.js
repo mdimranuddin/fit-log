@@ -68,7 +68,7 @@ export default function WorkoutDetail() {
         <div style={{position:"relative", minHeight:"450px", borderRadius:"16px", overflow:"hidden"}}>
           <Image src={workout.image} alt={workout.name} fill
             sizes="(max-width:768px) 100vw, 50vw"
-            style={{objectFit:"cover"}} priority />
+            style={{objectFit:"contain", backgroundColor:"#1a1a1a"}} priority />
         </div>
 
         <div>
